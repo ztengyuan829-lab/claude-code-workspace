@@ -45,6 +45,20 @@ Settings → General → **Root Directory** に `okaeri` を指定します。
 編集は Artifact 版のページ（claude.ai）で行います。サイトごとに別の Artifact です。公開サイトに反映するには、
 編集後の内容をこのリポジトリの `index.html` に反映して push します。
 
+## トップページの三案（比較用）
+
+`proposals.html` から、構成から考え直したトップページの三案を見比べられます。
+各案は Bloom Terra と おかえりの食卓の二ページで一組です。
+
+- `proposals/a-*.html` — 案A「紙面」：季刊誌のような縦組みと奥付
+- `proposals/b-*.html` — 案B「光」：一画面一場面、スクロールで紙の色が移ろう
+- `proposals/c-*.html` — 案C「手と図」：貼りつく目次と、手描きの図
+
+内容は本番の `index.html` と `okaeri/index.html` のデータから組み立てています。
+本番を編集したら `node tools/build-proposals.mjs` で作り直します（組み立てのコードは `tools/proposals/`）。
+案で新しく足した文章は `tools/proposals/copy.mjs` にまとめてあります（叩き台）。
+比較用の見本なので、編集モードはまだ付いていません。採用する案が決まったら本番に載せ替えます。
+
 ## 仕組み
 
 ページの内容は `<script id="site-data">` の JSON に入っていて、`app-code` がそこから
