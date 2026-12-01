@@ -7,13 +7,13 @@ import { BT, OK } from './copy.mjs';
 const FONTS = fonts('family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Instrument+Serif:ital@0;1');
 
 // 場面ごとの色。--ground と --ink を入れ替えていく
-const TONES_BT = {
+export const TONES_BT = {
   night: ['#11161F', '#E9E3D6', '#9AA0A8', '#C9A45C', '#1B222D'],
   dawn: ['#2A3142', '#EDE6D9', '#B3B1AE', '#D8B676', '#353D50'],
   morning: ['#E2D8C7', '#1F2631', '#5D6168', '#8A6424', '#D6CBB7'],
   day: ['#F1ECE3', '#1F2631', '#61656B', '#8A6424', '#E5DED1'],
 };
-const TONES_OK = {
+export const TONES_OK = {
   street: ['#E7E6E1', '#24272A', '#5F6366', '#A04A2C', '#D9D8D2'],
   door: ['#EDE2CF', '#2B2520', '#6D6155', '#A04A2C', '#E0D3BC'],
   table: ['#F2E2C4', '#2E2219', '#6E5A47', '#A5482A', '#E6D2AE'],
@@ -24,7 +24,7 @@ function toneCss(t) {
     `body[data-tone="${k}"],html:not(.js-tone) .scene[data-tone="${k}"]{--ground:${g};--ink:${i};--ink-soft:${s};--accent:${a};--paper-deep:${p}}`).join('\n');
 }
 
-const CSS = (tones) => `
+export const CSS = (tones) => `
 :root{--gut:clamp(1.25rem,5vw,4rem);
   --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
   --sans:"Noto Sans JP","Hiragino Sans",sans-serif;
@@ -109,8 +109,8 @@ body{font-family:var(--sans);font-weight:300;font-size:clamp(.95rem,.25vw + .9re
 @media (max-width:760px){.focus-list li{grid-template-columns:1fr;gap:.75rem}}
 
 .intro{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;margin-bottom:clamp(3rem,8vw,7rem)}
-.intro__h{grid-column:1 / span 6;font-family:var(--serif);font-weight:300;font-size:clamp(1.7rem,3.6vw,3rem);line-height:1.65;letter-spacing:.08em;white-space:pre-line}
-.intro__p{grid-column:8 / span 5;align-self:end;font-family:var(--serif);line-height:2.2}
+.intro__h{grid-column:1 / span 7;font-family:var(--serif);font-weight:300;font-size:clamp(1.7rem,3.6vw,3rem);line-height:1.65;letter-spacing:.08em;white-space:pre-line}
+.intro__p{grid-column:9 / span 4;align-self:end;font-family:var(--serif);line-height:2.2}
 .intro__p p+p{margin-top:1.6em}
 .intro .cap{grid-column:1 / -1}
 @media (max-width:760px){.intro__h,.intro__p{grid-column:1 / -1}}
