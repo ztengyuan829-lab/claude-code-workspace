@@ -1,0 +1,59 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IPAGothic",sans-serif;color:#000}
+.page{width:210mm;height:297mm;padding:20mm 16mm 16mm 18mm}
+.no{font-size:10pt;margin-left:8mm}
+h1{font-size:15pt;font-weight:normal;text-align:center;letter-spacing:0.9em;margin:1mm 0 3mm 0.9em}
+table{width:100%;border-collapse:collapse;font-size:11pt}
+td{border:0.35mm solid #000;padding:0 1.5mm}
+.l{text-align:center;width:22mm}
+.box{border:0.35mm solid #000;border-top:none;height:216mm}
+</style></head><body><div class="page">
+<div class="no">第里２号様式</div>
+<h1>自宅付近案内図</h1>
+<table>
+<tr style="height:13mm"><td class="l">目　標</td><td colspan="4" style="padding-left:3mm">イチョウ公園（自宅の西隣）</td></tr>
+<tr style="height:14mm"><td class="l">交通機関</td><td style="width:19mm;vertical-align:top;padding-top:2mm">最寄り駅</td><td style="padding-left:2mm;font-size:10pt">JR中央線 武蔵小金井駅<br>（徒歩約15分）</td><td style="width:30mm;white-space:nowrap;text-align:center;line-height:1.35">バス路線・<br>最寄りバス停</td><td style="width:47mm"></td></tr>
+</table>
+<div class="box"><svg viewBox="0 0 1760 2160" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" font-family="IPAGothic" >
+<defs><marker id="ah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0L10,5L0,10z" fill="#d00"/></marker></defs>
+<!-- 多磨霊園 -->
+<path d="M1250,2160 L1500,1800 L1760,1700 L1760,2160Z" fill="#e3f1e3" stroke="#6a6" stroke-width="3"/>
+<text x="1530" y="2040" font-size="50" fill="#363">多磨霊園</text>
+<!-- 都道14号 -->
+<rect x="0" y="660" width="1760" height="70" fill="#ddd" stroke="#555" stroke-width="3"/>
+<text x="1080" y="645" font-size="48">都道14号</text>
+<!-- 小金井街道 -->
+<path d="M400,0 L470,0 L560,2160 L490,2160Z" fill="#ddd" stroke="#555" stroke-width="3"/>
+<text x="0" y="0" font-size="52" transform="translate(330,1250) rotate(90)">小金井街道（都道248号）</text>
+<!-- 左折する道 -->
+<rect x="510" y="1120" width="640" height="46" fill="#eee" stroke="#555" stroke-width="3"/>
+<!-- 公園北側の道・自宅横の道 -->
+<rect x="1150" y="1010" width="370" height="36" fill="#eee" stroke="#555" stroke-width="3"/>
+<rect x="1484" y="900" width="36" height="500" fill="#eee" stroke="#555" stroke-width="3"/>
+<!-- イチョウ公園 -->
+<rect x="1150" y="1046" width="334" height="300" fill="#e3f1e3" stroke="#6a6" stroke-width="4"/>
+<text x="1317" y="1210" font-size="50" text-anchor="middle" fill="#363">イチョウ公園</text>
+<!-- 小島工務店 -->
+<rect x="530" y="1010" width="110" height="90" fill="#fff" stroke="#000" stroke-width="4"/>
+<text x="655" y="1060" font-size="44">小島工務店</text>
+<text x="655" y="1108" font-size="36" fill="#d00">（ここを左折）</text>
+<!-- 前原小 -->
+<rect x="1150" y="200" width="300" height="160" fill="#fff" stroke="#000" stroke-width="3"/>
+<text x="1300" y="295" font-size="40" text-anchor="middle">市立前原小学校</text>
+<!-- 自宅 -->
+<path d="M1560,1000 L1625,940 L1690,1000 L1690,1080 L1560,1080Z" fill="#d00"/>
+<text x="1625" y="1140" font-size="56" font-weight="bold" text-anchor="middle" fill="#d00">自宅</text>
+<!-- 道順 -->
+<polyline points="445,120 470,1000 495,1143 1120,1143" fill="none" stroke="#d00" stroke-width="10" stroke-dasharray="30,18"/>
+<polyline points="1150,1028 1502,1028 1502,1040 1545,1040" fill="none" stroke="#d00" stroke-width="10" stroke-dasharray="30,18" marker-end="url(#ah)"/>
+<line x1="1130" y1="1130" x2="1150" y2="1050" stroke="#d00" stroke-width="10" stroke-dasharray="20,12"/>
+<!-- 駅 -->
+<text x="520" y="70" font-size="48">↑ 武蔵小金井駅（JR中央線）</text>
+<text x="560" y="130" font-size="40">駅南口から小金井街道を南へ、徒歩約15分</text>
+<!-- 方位 -->
+<g transform="translate(1660,120)"><path d="M0,-70 L30,40 L0,20 L-30,40Z" fill="#000"/><text y="-80" font-size="44" text-anchor="middle">N</text></g>
+<text x="20" y="2140" font-size="34" fill="#555">※略図（縮尺不定）　赤の点線：駅からの道順</text>
+</svg></div>
+</div></body></html>
