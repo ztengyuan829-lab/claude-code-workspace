@@ -15,5 +15,5 @@ def build(txt,name,out):
     s='<div class="q" '.join(parts)
     s=s.replace('</body>','''<script>for(const a of document.querySelectorAll('.a')){let f=10.5;while(a.scrollHeight>a.clientHeight+1&&f>7){f-=0.25;a.style.fontSize=f+'pt'}a.dataset.f=f}</script></body>''')
     open(out,'w').write(s)
-build('father.txt','','father.html')
+build('father.txt','藤原　良司','father.html')
 build('mother.txt','藤原　直美','mother.html')
