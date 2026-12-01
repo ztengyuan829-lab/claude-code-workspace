@@ -58,7 +58,7 @@ const names={1:'田宮　信之介'};
 for(let i=1;i<=6;i++){
  h+=`<tr style="height:17mm"><td rowspan="3" style="text-align:center;padding-top:2mm">${i}</td><td style="padding-top:1.5mm">氏名<div style="font-size:12pt;text-align:center;margin-top:1mm;letter-spacing:0.15em">${names[i]||''}</div></td>`+
   (i==1?`<td rowspan="18" style="padding:0"><div class="area" data-n="34" data-top="1" style="height:202mm;border:none"><div class="txt"><p>思春期を迎え、自分自身の生い立ちや将来について考えていく大切な時期にあります。これまでの生育歴を踏まえながら、本人の意思を尊重することと、社会の中で生きていくために必要な力を育むことの両方を大切にしています。本人が自分の人生を肯定し、自立に向けて主体的に歩んでいけるよう、関係機関と連携しながら支えていきたいと考えています。</p></div></div></td>`:'')+
-  `</tr><tr style="height:8mm"><td style="vertical-align:middle;padding-left:18mm">年　　月　　日生</td></tr><tr style="height:8mm"><td style="vertical-align:middle">性別　　　男　・　女</td></tr>`;
+  `</tr><tr style="height:8mm"><td style="vertical-align:middle;padding-left:${i==1?'10mm':'18mm'}">${i==1?'2012年　10月　24日生':'年　　月　　日生'}</td></tr><tr style="height:8mm"><td style="vertical-align:middle">性別　　　${i==1?'<span style="border:0.3mm solid #000;border-radius:50%;padding:0 1mm">男</span>':'男'}　・　女</td></tr>`;
 }
 t.innerHTML=h;
 // 点線と文字の配置
