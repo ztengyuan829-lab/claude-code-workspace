@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>トップページ三案</title>
+<meta name="description" content="Bloom Terra と おかえりの食卓のトップページを、構成から考え直した三つの案の比較。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500&family=Cormorant+Garamond:ital@1&display=swap">
+<style>
+:root{--ground:#ECE8E0;--paper:#F4F1EA;--ink:#1E2026;--soft:#62646A;--line:rgba(30,32,38,.2);--accent:#8A6424;
+  --mincho:"Shippori Mincho B1","Yu Mincho",serif;--sans:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;--lat:"Cormorant Garamond",serif;--gut:clamp(1rem,4.5vw,3rem)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ground:#16171B;--paper:#1E2025;--ink:#E8E3D8;--soft:#A19D95;--line:rgba(232,227,216,.2);--accent:#D3B074}}
+:root[data-theme="dark"]{--ground:#16171B;--paper:#1E2025;--ink:#E8E3D8;--soft:#A19D95;--line:rgba(232,227,216,.2);--accent:#D3B074}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.95;letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+.wrap{max-width:80rem;margin-inline:auto;padding-inline:var(--gut)}
+.lat{font-family:var(--lat);font-style:italic}
+.cap{font-size:.7rem;letter-spacing:.26em;color:var(--soft)}
+header{padding-block:clamp(3rem,8vw,6rem) clamp(2.5rem,6vw,4rem);border-bottom:1px solid var(--ink)}
+h1{font-family:var(--mincho);font-weight:500;font-size:clamp(2rem,5vw,3.6rem);line-height:1.45;letter-spacing:.08em;margin:1.2rem 0 1.5rem}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);max-width:64rem}
+.intro p+p{margin-top:1em}
+@media (max-width:760px){.intro{grid-template-columns:1fr}}
+.notice{margin-top:2rem;padding:1rem 1.25rem;border-left:2px solid var(--accent);background:var(--paper);font-size:.86rem;max-width:64rem}
+.toc{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin-top:2rem;font-size:.86rem}
+.toc a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+.common{padding-block:clamp(3rem,7vw,5rem);border-bottom:1px solid var(--line)}
+.common h2,.prop h2{font-family:var(--mincho);font-weight:500;font-size:clamp(1.5rem,3vw,2.2rem);letter-spacing:.08em;line-height:1.5}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.25rem,3vw,2.5rem);margin-top:2rem}
+.grid3 h3{font-family:var(--mincho);font-weight:500;font-size:1.1rem;margin-bottom:.4rem}
+.grid3 p{font-size:.88rem;color:var(--soft)}
+@media (max-width:760px){.grid3{grid-template-columns:1fr}}
+
+.prop{padding-block:clamp(3.5rem,8vw,6rem);border-bottom:1px solid var(--ink)}
+.prop__head{display:grid;grid-template-columns:auto 1fr;gap:0 clamp(1rem,3vw,2.5rem);align-items:baseline;margin-bottom:2rem}
+.prop__letter{font-family:var(--lat);font-style:italic;font-size:clamp(4rem,10vw,7.5rem);line-height:.9;color:var(--accent);grid-row:span 2}
+.prop__sub{font-size:.95rem;color:var(--soft);margin-top:.4rem}
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.28fr);gap:clamp(.75rem,2vw,1.5rem);align-items:end}
+.shots + .shots{margin-top:clamp(1.5rem,3vw,2.5rem)}
+.shots figure{display:grid;gap:.5rem}
+.shots img{border:1px solid var(--line);width:100%;height:auto}
+.shots figcaption{font-size:.74rem;color:var(--soft);display:flex;justify-content:space-between;gap:1rem}
+.open{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.open a{text-decoration:none;font-size:.84rem;letter-spacing:.08em;padding:.6rem 1.1rem;border:1px solid var(--ink)}
+.open a:hover{background:var(--ink);color:var(--ground)}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.5rem,4vw,4rem);margin-top:clamp(2rem,5vw,3rem)}
+.spec dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding-block:.9rem;border-top:1px solid var(--line)}
+.spec dt{font-size:.74rem;letter-spacing:.18em;color:var(--soft);padding-top:.2rem}
+.spec dd{font-size:.9rem}
+@media (max-width:760px){.spec{grid-template-columns:1fr}.spec dl div{grid-template-columns:1fr;gap:.2rem}}
+.sw{display:flex;gap:.35rem;margin-top:.4rem;flex-wrap:wrap}
+.sw span{width:2.1rem;height:2.1rem;border:1px solid var(--line)}
+.flow{counter-reset:f;display:grid;gap:.15rem}
+.flow li{counter-increment:f;display:grid;grid-template-columns:1.8rem 1fr;font-size:.86rem}
+.flow li::before{content:counter(f,decimal-leading-zero);font-family:var(--lat);font-style:italic;color:var(--accent)}
+
+.rest{padding-block:clamp(3rem,7vw,5rem)}
+.rest h2{font-family:var(--mincho);font-weight:500;font-size:clamp(1.3rem,2.4vw,1.7rem);letter-spacing:.08em;margin-bottom:1.25rem}
+.rest ul li{padding-block:.6rem;border-top:1px solid var(--line);font-size:.9rem}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
+@media (max-width:760px){.cols2{grid-template-columns:1fr}}
+footer{padding-block:2rem 4rem;font-size:.76rem;color:var(--soft)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="cap">BLOOM TERRA ／ おかえりの食卓 — トップページ三案</p>
+  <h1>同じ考えから、<br>三つの違う紙面へ。</h1>
+  <div class="intro">
+    <p>今のサイトの内容と機能はそのままに、構成から考え直した三案です。どの案も Bloom Terra と おかえりの食卓の二つで一組になっています。共通する考え方は「分けない」こと。支える人と支えられる人、教える人と教わる人、つくる人と食べる人を、席や見出しの上で分けないことです。</p>
+    <p>色や書体を替えただけの案はありません。A は誌面の組み方、B はスクロールそのもの、C は図と目次で、それぞれ別の骨組みを持っています。各ページの下にある帯から、案どうし・サイトどうしを行き来できます。</p>
+  </div>
+  <p class="notice">参考サイト（土と風、NOT A HOTEL、YADOKARI、The Long Table ほか）は、この作業環境のネットワーク設定で接続が遮断されていて閲覧できませんでした。分析や模倣はしておらず、三案はいただいた要件と既存の内容だけから組み立てています。</p>
+  <nav class="toc" aria-label="案"><a href="#a">A 紙面</a><a href="#b">B 光</a><a href="#c">C 手と図</a><a href="#notes">新しく書いた文章と写真について</a></nav>
+</div></header>
+
+<section class="common"><div class="wrap">
+  <h2>二つのサイトの、共通と違い</h2>
+  <div class="grid3">
+    <div><h3>共通するもの</h3><p>生成りや和紙を思わせる地の色、細い罫線、角丸と影を使わない面。どの案でも二つのサイトは同じ骨組みを持ち、並べると一つの考えから出ていることが分かります。</p></div>
+    <div><h3>Bloom Terra</h3><p>ロゴの紺と金を引き継ぎ、落ち着いた会社の顔に。暮らし・家族・教育・地域・自然の「五つの範囲」と、意義と事業を両立させる姿勢を、新しい章として加えました。</p></div>
+    <div><h3>おかえりの食卓</h3><p>赤土や柿渋のような暖色で、もっと手ざわりのある顔に。「次の開催」と「予約する」をどの案でも最初の一画面に入れ、だれでも同じテーブルにつけることを形で見せます。</p></div>
+  </div>
+</div></section>
+
+<section class="prop" id="a"><div class="wrap">
+  <div class="prop__head"><span class="prop__letter">A</span><h2>紙面 — 季刊誌のように組む</h2><p class="prop__sub">縦組みの大見出し、余白に置いた章番号、最後に奥付。めくるように読むサイト。</p></div>
+  <div class="shots">
+    <figure><a href="proposals/a-bloomterra.html"><img src="proposals/shots/a-bloomterra-pc.jpg" alt="案A Bloom Terra のトップ画面" loading="lazy"></a><figcaption><span>Bloom Terra</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/a-bloomterra-sp.jpg" alt="案A Bloom Terra のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="shots">
+    <figure><a href="proposals/a-okaeri.html"><img src="proposals/shots/a-okaeri-pc.jpg" alt="案A おかえりの食卓のトップ画面" loading="lazy"></a><figcaption><span>おかえりの食卓</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/a-okaeri-sp.jpg" alt="案A おかえりの食卓のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="open"><a href="proposals/a-bloomterra.html">Bloom Terra を開く →</a><a href="proposals/a-okaeri.html">おかえりの食卓を開く →</a></div>
+  <div class="spec">
+    <dl>
+      <div><dt>骨組み</dt><dd>12段組の非対称グリッド。写真と縦組みの見出しを見開きで向かい合わせ、本文は二段組。会社概要は雑誌の「奥付」として最後に置く。</dd></div>
+      <div><dt>おかえりの食卓</dt><dd>次回の開催を「お品書き」として組み、予約ボタンは朱の角印に。よくある質問は「問／答」の対談形式。</dd></div>
+      <div><dt>書体</dt><dd>しっぽり明朝 B1（見出し・本文）／ Cormorant Garamond 斜体（欧文）／ 角ゴシック（小さな注記）</dd></div>
+      <div><dt>動き</dt><dd>要素が静かに浮かび上がるだけ。紙の繊維をごく薄く重ねる。</dd></div>
+    </dl>
+    <dl>
+      <div><dt>流れ</dt><dd><ol class="flow"><li>表紙（縦組みの見出し＋写真）</li><li>ステートメント</li><li>ごあいさつ（人物の見開き）</li><li>五つの範囲（目次のように段をずらす）</li><li>事業として／大切にしていること／事業内容</li><li>囲み記事：おかえりの食卓</li><li>お問い合わせ → 奥付</li></ol></dd></div>
+      <div><dt>色</dt><dd><div class="sw"><span style="background:#EEE9DF"></span><span style="background:#1D232C"></span><span style="background:#8A6424"></span>　<span style="background:#F1E9DA"></span><span style="background:#2B2420"></span><span style="background:#B0432A"></span></div></dd></div>
+      <div><dt>向いていること</dt><dd>文章をじっくり読ませたい。講演や取材の依頼主に、考えの深さを伝えたい。</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="prop" id="b"><div class="wrap">
+  <div class="prop__head"><span class="prop__letter">B</span><h2>光 — 一画面に一場面</h2><p class="prop__sub">スクロールにつれて紙の色が移ろう。Bloom Terra は夜から朝へ、食卓は外の光から灯りのともる部屋へ。</p></div>
+  <div class="shots">
+    <figure><a href="proposals/b-bloomterra.html"><img src="proposals/shots/b-bloomterra-pc.jpg" alt="案B Bloom Terra のトップ画面" loading="lazy"></a><figcaption><span>Bloom Terra</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/b-bloomterra-sp.jpg" alt="案B Bloom Terra のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="shots">
+    <figure><a href="proposals/b-okaeri.html"><img src="proposals/shots/b-okaeri-pc.jpg" alt="案B おかえりの食卓のトップ画面" loading="lazy"></a><figcaption><span>おかえりの食卓</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/b-okaeri-sp.jpg" alt="案B おかえりの食卓のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="open"><a href="proposals/b-bloomterra.html">Bloom Terra を開く →</a><a href="proposals/b-okaeri.html">おかえりの食卓を開く →</a></div>
+  <div class="spec">
+    <dl>
+      <div><dt>骨組み</dt><dd>画面いっぱいの場面を縦に重ねる。人物写真は画面に貼りついたまま、横で文章だけが流れる。五つの範囲は、画面の中央に来た語だけが濃くなる。</dd></div>
+      <div><dt>おかえりの食卓</dt><dd>最初の画面の下に次回の日にち・時間・場所を一行で。最後は暗い部屋に灯った窓と「参加を申し込む」。今のサイトにある灯りの窓を、物語の終わりに置き直した。</dd></div>
+      <div><dt>書体</dt><dd>Noto Serif JP の細いウェイト（見出し）／ Noto Sans JP（本文）／ Instrument Serif 斜体（欧文）</dd></div>
+      <div><dt>動き</dt><dd>背景色の移り変わり、ロゴの円を一筆で描く線、一覧の焦点。どれも「動きを減らす」設定では止まる。</dd></div>
+    </dl>
+    <dl>
+      <div><dt>流れ</dt><dd><ol class="flow"><li>夜：表紙</li><li>夜：ステートメントが一行ずつ</li><li>夜明け：ごあいさつ（写真が貼りつく）</li><li>朝：五つの範囲</li><li>昼：事業として／大切にしていること／事業内容</li><li>朝：おかえりの食卓へ</li><li>昼：お問い合わせ・会社概要</li></ol></dd></div>
+      <div><dt>色</dt><dd><div class="sw"><span style="background:#11161F"></span><span style="background:#2A3142"></span><span style="background:#E2D8C7"></span><span style="background:#F1ECE3"></span>　<span style="background:#E7E6E1"></span><span style="background:#F2E2C4"></span><span style="background:#1E1712"></span><span style="background:#E6A869"></span></div></dd></div>
+      <div><dt>向いていること</dt><dd>はじめて訪れた人に、ブランドの空気を一度で伝えたい。良い写真がそろったときに最も強くなる案。</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="prop" id="c"><div class="wrap">
+  <div class="prop__head"><span class="prop__letter">C</span><h2>手と図 — 図面帳のように</h2><p class="prop__sub">左に貼りつく目次、右に手で引いたような図と記述。考えを「図」にして見せる。</p></div>
+  <div class="shots">
+    <figure><a href="proposals/c-bloomterra.html"><img src="proposals/shots/c-bloomterra-pc.jpg" alt="案C Bloom Terra のトップ画面" loading="lazy"></a><figcaption><span>Bloom Terra</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/c-bloomterra-sp.jpg" alt="案C Bloom Terra のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="shots">
+    <figure><a href="proposals/c-okaeri.html"><img src="proposals/shots/c-okaeri-pc.jpg" alt="案C おかえりの食卓のトップ画面" loading="lazy"></a><figcaption><span>おかえりの食卓</span><span>1440px</span></figcaption></figure>
+    <figure><img src="proposals/shots/c-okaeri-sp.jpg" alt="案C おかえりの食卓のスマートフォン表示" loading="lazy"><figcaption><span>390px</span></figcaption></figure>
+  </div>
+  <div class="open"><a href="proposals/c-bloomterra.html">Bloom Terra を開く →</a><a href="proposals/c-okaeri.html">おかえりの食卓を開く →</a></div>
+  <div class="spec">
+    <dl>
+      <div><dt>骨組み</dt><dd>目次の列と本文の列の二つだけ。目次は今読んでいる章に線が引かれる。章は「F-01」「W-01」のような番号で整理し、方眼の地を所々に敷く。</dd></div>
+      <div><dt>図</dt><dd>Bloom Terra は五つの範囲が重なり、中心に「居場所」ができる図。食卓は長いテーブルの平面図で、どの席にも名札や役割の区別がないことを、そのまま描いた。線は少し揺らして手描きの感触に。</dd></div>
+      <div><dt>書体</dt><dd>角ゴシック Antique（見出し・本文）／ IBM Plex Mono（番号）／ クレー（手書きの書き込み）</dd></div>
+      <div><dt>動き</dt><dd>図の線が、ペンで引くように描かれていく。目次の下線が章に合わせて移る。</dd></div>
+    </dl>
+    <dl>
+      <div><dt>流れ</dt><dd><ol class="flow"><li>考え（大見出し）</li><li>五つの範囲（重なりの図＋一覧）</li><li>ごあいさつ</li><li>大切にしていること</li><li>事業内容</li><li>事業として＋おかえりの食卓</li><li>会社概要 → お問い合わせ</li></ol></dd></div>
+      <div><dt>色</dt><dd><div class="sw"><span style="background:#E8E4DB"></span><span style="background:#1E2A3A"></span><span style="background:#9C7A3C"></span>　<span style="background:#EAE0CD"></span><span style="background:#302C27"></span><span style="background:#B5452F"></span></div></dd></div>
+      <div><dt>向いていること</dt><dd>写真がまだ少ない今でも成立する。自治体や企業など、事業の中身を整理して見たい相手に強い。</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="rest" id="notes"><div class="wrap cols2">
+  <div>
+    <h2>新しく書いた文章（叩き台）</h2>
+    <ul>
+      <li>「暮らしを、つくりなおす。」と英文の一行</li>
+      <li>五つの範囲（人と自然・家族・教育・地域・暮らし）の見出しと一文ずつ</li>
+      <li>「意味のあることを、きちんと仕事にする。」の章</li>
+      <li>おかえりの食卓の「同じテーブルに、座ります。」と二段落</li>
+      <li>平面図の書き込み三つ</li>
+    </ul>
+    <p style="margin-top:1rem;font-size:.86rem;color:var(--soft)">どれも「考え方」として書き、実績・人数・回数などの事実は足していません。それ以外の文章は今のサイトのままです。言い回しは直していただく前提です。</p>
+  </div>
+  <div>
+    <h2>写真について</h2>
+    <ul>
+      <li>実在する写真は、代表のプロフィール写真とロゴだけです。ほかの写真は用意しておらず、架空の写真も入れていません。</li>
+      <li>写真の枠には「撮影予定」として、何をどう撮るかの指示を書いています。撮影の手引きとしてそのまま使えます。</li>
+      <li>プロフィール写真は、A と C では白黒に、B では彩度を落として、紙の色になじませています（元の写真は変えていません）。</li>
+    </ul>
+  </div>
+  <div>
+    <h2>そのまま引き継いでいるもの</h2>
+    <ul>
+      <li>今のサイトの全項目（ごあいさつ、大切にしていること、事業内容、会社概要、お問い合わせ／次回の開催、よくある質問、場所、主催）</li>
+      <li>予約フォームへの導線（/okaeri/yoyaku/）、Instagram・Threads へのリンク</li>
+      <li>未記入の欄は点線で「記入」と分かる表示</li>
+      <li>スマートフォンでの全画面の目次、動きを減らす設定への対応</li>
+    </ul>
+  </div>
+  <div>
+    <h2>選んだあとにすること</h2>
+    <ul>
+      <li>この三案は比較用の見本で、編集モード（文字をクリックして直す機能）はまだ付いていません。</li>
+      <li>採用する案が決まったら、今のサイトと同じ編集・保存の仕組みに載せ替えて、本番の index.html と okaeri/index.html を置き換えます。</li>
+      <li>案どうしの「いいところ取り」もできます（例：C の図を A の誌面に入れる）。</li>
+    </ul>
+  </div>
+</div></section>
+<footer><div class="wrap">内容は本番ページのデータから組み立てています（node tools/build-proposals.mjs）。</div></footer>
+</body>
+</html>
