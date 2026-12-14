@@ -1,6 +1,6 @@
 # Bloom Terra — ホームページ
 
-合同会社 Bloom Terra（代表 NAOMI ATSUTA / @naoon_20）のホームページ。
+合同会社 Bloom Terra（代表 NAOMI FUJIWARA / @naoon_20）のホームページ。
 
 2つのサイトが入っています。ビルド不要、どちらも1ファイル完結です。
 
