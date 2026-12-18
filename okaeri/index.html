@@ -5,6 +5,17 @@
 <script>(function(p){if(p.slice(-1)!=="/"&&p.split("/").pop().indexOf(".")<0)document.write('<base href="'+p+'/">');})(location.pathname);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>おかえりの食卓</title>
+<meta name="description" content="地域みんなの食堂「おかえりの食卓」。子どもも、大人も、おとしよりも。ひとりでも、家族でも。何も持たずに来て大丈夫です。今日も、あなたの席があります。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="おかえりの食卓｜地域みんなの食堂">
+<meta property="og:title" content="おかえりの食卓｜地域みんなの食堂">
+<meta property="og:description" content="地域みんなの食堂「おかえりの食卓」。子どもも、大人も、おとしよりも。ひとりでも、家族でも。何も持たずに来て大丈夫です。今日も、あなたの席があります。">
+<meta property="og:url" content="https://bloomterra-naomi-5115.vercel.app/okaeri">
+<meta property="og:image" content="https://bloomterra-naomi-5115.vercel.app/okaeri/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Klee+One:wght@400;600&display=swap">
@@ -14,11 +25,11 @@
   --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
   --sans:"Noto Sans JP","Hiragino Sans",sans-serif;
   --latin:"Instrument Serif","Noto Serif JP",serif}
-body[data-tone="dusk"],html:not(.js-tone) .scene[data-tone="dusk"]{--ground:#F7EBD8;--ink:#3A2A1E;--ink-soft:#7A6450;--accent:#B4552F;--paper-deep:#EEDCBF;--leaf:#6F8456}
+body[data-tone="dusk"],html:not(.js-tone) .scene[data-tone="dusk"]{--ground:#F7EBD8;--ink:#3A2A1E;--ink-soft:#7A6450;--accent:#A84F2C;--paper-deep:#EEDCBF;--leaf:#6F8456}
 body[data-tone="street"],html:not(.js-tone) .scene[data-tone="street"]{--ground:#F1E8D8;--ink:#2B2520;--ink-soft:#6D6155;--accent:#A04A2C;--paper-deep:#E4D7C0}
 body[data-tone="door"],html:not(.js-tone) .scene[data-tone="door"]{--ground:#EDE2CF;--ink:#2B2520;--ink-soft:#6D6155;--accent:#A04A2C;--paper-deep:#E0D3BC}
 body[data-tone="table"],html:not(.js-tone) .scene[data-tone="table"]{--ground:#F2E2C4;--ink:#2E2219;--ink-soft:#6E5A47;--accent:#A5482A;--paper-deep:#E6D2AE}
-body[data-tone="lamp"],html:not(.js-tone) .scene[data-tone="lamp"]{--ground:#F3D6AE;--ink:#3A2418;--ink-soft:#6E4A33;--accent:#A5482A;--paper-deep:#EBC795;--leaf:#5E7448}
+body[data-tone="lamp"],html:not(.js-tone) .scene[data-tone="lamp"]{--ground:#F3D6AE;--ink:#3A2418;--ink-soft:#6E4A33;--accent:#9B4427;--paper-deep:#EBC795;--leaf:#5E7448}
 
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -148,10 +159,10 @@ body{word-break:auto-phrase;text-wrap:pretty}
 .doors{margin-top:-5rem}}
 @media (max-width:760px){.okh__media--photo img{object-position:0% 0%}.okh__title{font-size:1.45rem;letter-spacing:.16em}.okh__title span:nth-child(2){padding-top:1.6em}.okh__media--photo .okh__eyebrow{display:none}}
 .doors{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,2vw,1.6rem);width:min(1100px,calc(100% - 2rem));margin:clamp(-9rem,-16vw,-5rem) auto 0}
-.door{--c:#D9735A;--cd:#B95840;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:.35rem;padding:clamp(1.1rem,3vw,2rem) .5rem clamp(1rem,2.6vw,1.8rem);border-radius:clamp(14px,2vw,22px) clamp(14px,2vw,22px) 4px 4px;background:var(--c);color:#fff;text-decoration:none;box-shadow:0 6px 0 var(--cd),0 22px 40px -26px rgba(60,30,10,.6);transition:transform .3s,box-shadow .3s}
+.door{--c:#C84C2E;--cd:#994935;position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:.35rem;padding:clamp(1.1rem,3vw,2rem) .5rem clamp(1rem,2.6vw,1.8rem);border-radius:clamp(14px,2vw,22px) clamp(14px,2vw,22px) 4px 4px;background:var(--c);color:#fff;text-decoration:none;box-shadow:0 6px 0 var(--cd),0 22px 40px -26px rgba(60,30,10,.6);transition:transform .3s,box-shadow .3s}
 .door:hover{transform:translateY(-4px);box-shadow:0 10px 0 var(--cd),0 26px 44px -26px rgba(60,30,10,.6)}
-.door--2{--c:#6E9F94;--cd:#4F8076}
-.door--3{--c:#E39B3E;--cd:#C57E22}
+.door--2{--c:#537D74;--cd:#406860}
+.door--3{--c:#A36618;--cd:#865617}
 .door__ic{width:clamp(2.6rem,7vw,4rem);aspect-ratio:1;margin-bottom:.3rem}
 .door__ic svg{width:100%;height:100%}
 .door__s{font-size:clamp(.66rem,1.6vw,.9rem);letter-spacing:.12em;opacity:.95}
@@ -427,6 +438,12 @@ body.editing .photo__tools{display:flex}
 body.editing .bar{position:absolute}
 .noscript{padding:2rem var(--gut);text-align:center}
 
+
+/* 指で押しやすく：見た目は変えずに、押せる範囲を44px四方まで広げる */
+.ul,.bar__book{position:relative}
+.ul::before,.bar__book::before{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
+.bar__brand{min-height:44px}
+.menu-btn{min-width:44px;min-height:44px}
 </style>
 </head>
 <body data-tone="dusk">
@@ -436,6 +453,7 @@ body.editing .bar{position:absolute}
 (function(){
 "use strict";
 
+var META_HEAD = '<meta name="description" content="地域みんなの食堂「おかえりの食卓」。子どもも、大人も、おとしよりも。ひとりでも、家族でも。何も持たずに来て大丈夫です。今日も、あなたの席があります。">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="おかえりの食卓｜地域みんなの食堂">\n<meta property="og:title" content="おかえりの食卓｜地域みんなの食堂">\n<meta property="og:description" content="地域みんなの食堂「おかえりの食卓」。子どもも、大人も、おとしよりも。ひとりでも、家族でも。何も持たずに来て大丈夫です。今日も、あなたの席があります。">\n<meta property="og:url" content="https://bloomterra-naomi-5115.vercel.app/okaeri">\n<meta property="og:image" content="https://bloomterra-naomi-5115.vercel.app/okaeri/media/og.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="ja_JP">\n<meta name="twitter:card" content="summary_large_image">';
 var FONT_HEAD = '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
   + '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
   + '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=Klee+One:wght@400;600&display=swap">';
@@ -1174,7 +1192,7 @@ function buildDocument(d){
   return '<!doctype html>\n<html lang="ja">\n<head>\n<meta charset="utf-8">\n'
     +'<script>(function(p){if(p.slice(-1)!=="/"&&p.split("/").pop().indexOf(".")<0)document.write(\'<base href="\'+p+\'/">\');})(location.pathname);<\/script>\n'
     +'<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-    +"<title>おかえりの食卓<\/title>\n"+FONT_HEAD+"\n"+style+"\n<\/head>\n<body data-tone=\"dusk\">\n"
+    +"<title>おかえりの食卓<\/title>\n"+META_HEAD+"\n"+FONT_HEAD+"\n"+style+"\n<\/head>\n<body data-tone=\"dusk\">\n"
     +'<div id="app">'+renderAll(d)+"<\/div>\n"
     +'<noscript><p class="noscript">このページの表示には JavaScript が必要です。<\/p><\/noscript>\n'
     +'<script id="site-data" type="application/json">'+json+"<\/script>\n"+code+"\n<\/body>\n<\/html>";

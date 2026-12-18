@@ -1,5 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/okaeri/yoyaku", "destination": "/okaeri", "permanent": false },
+    { "source": "/okaeri/yoyaku/:path*", "destination": "/okaeri", "permanent": false },
+    { "source": "/okaeri/kanri", "destination": "/okaeri", "permanent": false },
+    { "source": "/okaeri/kanri/:path*", "destination": "/okaeri", "permanent": false }
+  ]
 }
