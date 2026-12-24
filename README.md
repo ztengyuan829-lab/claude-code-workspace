@@ -83,7 +83,7 @@ JavaScript が動かない環境でも初期表示用のマークアップは `#
 LINE や SNS でリンクを送ったときに出る画像と説明は、各ページの `<head>` と、`app-code` の `META_HEAD` に書いてあります（保存しても消えないよう、両方に同じものを入れています）。
 
 - 画像：`media/og.jpg`（Bloom Terra）、`okaeri/media/og.jpg`（おかえりの食卓）。1200×630
-- 公開アドレスを変えたら、`META_HEAD` と `<head>` の中の `https://bloomterra-naomi-5115.vercel.app` を書き換える
+- 公開アドレスを変えたら、`META_HEAD` と `<head>` の中の `https://bloomterra.vercel.app` を書き換える
 
 ## 予約ページと管理画面（準備中）
 

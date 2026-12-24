@@ -7,7 +7,7 @@
 - 出し先：Vercel のプロジェクト **bloomterra**（チーム **naomi-5115**）
 - 出すもの：このフォルダ（リポジトリの直下）。ビルドは不要。
   - `index.html` は合同会社 Bloom Terra、`okaeri/index.html` は おかえりの食卓（`/okaeri`）
-- 本番URL：https://bloomterra-naomi-5115.vercel.app （おかえりの食卓は /okaeri）
+- 本番URL：https://bloomterra.vercel.app （おかえりの食卓は /okaeri）
 
 ### 手順
 
@@ -21,7 +21,7 @@
 4. 本番に出す：`vercel deploy --prod --yes`
 5. ログインなしで開けるか確かめる：
    ```
-   curl -s -o /dev/null -w '%{http_code}\n' https://bloomterra-naomi-5115.vercel.app/okaeri
+   curl -s -o /dev/null -w '%{http_code}\n' https://bloomterra.vercel.app/okaeri
    ```
    - `200` なら完了。本番URLをユーザーに伝える
    - `401` や `302`（vercel.com/sso-api へ飛ぶ）、または「You Need Access」が出るときは、Vercel の保護がかかっている。
